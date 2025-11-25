@@ -1,0 +1,123 @@
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background: #e8edf5;
+}
+
+/* MAIN CARD */
+.container {
+  width: 92%;
+  max-width: 1200px;
+  background: #ffffff;
+  margin: 40px auto;
+  padding: 25px 30px;
+  border-radius: 14px;
+  box-shadow: 0 6px 28px rgba(0,0,0,0.12);
+}
+
+/* TITLE */
+h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #1c2b44;
+  margin-bottom: 20px;
+  text-align:center;
+}
+
+/* TEXT */
+p {
+  font-size: 15px;
+  margin-bottom: 20px;
+  text-align:center;
+}
+
+/* BUTTONS */
+button {
+  padding: 11px 18px;
+  border-radius: 6px;
+  border: none;
+  background: #2c3e50;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  filter: brightness(1.2);
+}
+
+button:active {
+  transform: scale(.98);
+}
+
+/* SEARCH INPUT */
+input {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-top: 14px;
+  width: 240px;
+  font-size:14px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+/* HEADER */
+th {
+  background: #273447;
+  color: #fff;
+  padding: 14px;
+  font-size: 14px;
+  letter-spacing: .3px;
+}
+
+/* DATA CELLS */
+td {
+  padding: 13px;
+  text-align: center;
+  background: white;
+  border-bottom: 1px solid #dde3ec;
+  font-size: 14px;
+}
+
+/* EVEN ROWS */
+tr:nth-child(even) td {
+  background: #f7f9fc;
+}
+
+/* HOVER */
+tr:hover td {
+  background:#dfe8f5 !important;
+  transition: .12s;
+}
+
+/* STATUS TAG COLORS */
+.status-critical {
+  font-weight: bold;
+  color: #d8000c;
+}
+
+.status-low {
+  font-weight: bold;
+  color: #ff8b00;
+}
+
+.status-safe {
+  font-weight: bold;
+  color: #0c8a43;
+}
